@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Hammerspoon
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
